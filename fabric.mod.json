@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "thorhammer",
+  "version": "${version}",
+  "name": "Thor Mace Modifier",
+  "description": "Modifies the vanilla Mace with a straight-line lightning throw (RMB) and an X-key Lightning Leap Ultimate.",
+  "authors": [
+    "Creator"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.thorhammer.ThorHammerMod"
+    ],
+    "client": [
+      "com.thorhammer.ThorHammerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
